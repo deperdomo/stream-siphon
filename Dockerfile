@@ -1,5 +1,5 @@
-# Usar Node.js 20 con Alpine para imagen más ligera
-FROM node:20-alpine
+# Usar Node.js 22 (mínimo que exige yt-dlp para YouTube) con Alpine para imagen más ligera
+FROM node:22-alpine
 
 # Instalar dependencias del sistema: FFmpeg, yt-dlp y certificados SSL
 # Nota: Usamos --break-system-packages porque Alpine 3.22+ tiene PEP 668 habilitado
